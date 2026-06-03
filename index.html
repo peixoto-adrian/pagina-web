@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroSustentável - Futuro da Agricultura</title>
+    <style>
+        :root {
+            --verde-escuro: #1b4332;
+            --verde-principal: #2d6a4f;
+            --verde-claro: #d8f3dc;
+            --texto: #2d3748;
+            --branco: #ffffff;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            color: var(--texto);
+            line-height: 1.6;
+            background-color: #f8f9fa;
+        }
+        header {
+            background-color: var(--verde-escuro);
+            color: var(--branco);
+            padding: 1.5rem;
+            text-align: center;
+        }
+        nav {
+            background-color: var(--verde-principal);
+            padding: 0.5rem;
+            text-align: center;
+        }
+        nav a {
+            color: var(--branco);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://unsplash.com') no-repeat center center/cover;
+            color: var(--branco);
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 1rem;
+        }
+        .hero h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .secao {
+            background: var(--branco);
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        h3 {
+            color: var(--verde-principal);
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--verde-claro);
+            padding-bottom: 0.5rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .card {
+            background: var(--verde-claro);
+            padding: 1.5rem;
+            border-radius: 6px;
+            border-left: 5px solid var(--verde-principal);
+        }
+        footer {
+            background-color: var(--verde-escuro);
+            color: var(--branco);
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Agro Sustentável</h1>
+        <p>Inovação, Preservação e Produtividade para o Campo</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#pilares">Pilares</a>
+        <a href="#praticas">Práticas</a>
+    </nav>
+
+    <div class="hero">
+        <h2>O Futuro Alinhado à Natureza</h2>
+        <p>Cultivando soluções ecológicas para alimentar o amanhã com responsabilidade.</p>
+    </div>
+
+    <div class="container">
+        <section id="sobre" class="secao">
+            <h3>O que é Agricultura Sustentável?</h3>
+            <p>A agricultura sustentável é um modelo de produção que visa garantir a segurança alimentar das gerações presentes e futuras. Esse equilíbrio é atingido ao integrar a viabilidade econômica do produtor à proteção dos ecossistemas e ao bem-estar social dos trabalhadores da terra.</p>
+        </section>
+
+        <section id="pilares" class="secao">
+            <h3>Os Três Pilares Principais</h3>
+            <div class="grid">
+                <div class="card">
+                    <h4>Ambiental</h4>
+                    <p>Foco na conservação do solo, uso consciente da água e redução de defensivos químicos.</p>
+                </div>
+                <div class="card">
+                    <h4>Econômico</h4>
+                    <p>Garantia de lucro para o agricultor por meio de tecnologias eficientes e redução de desperdícios.</p>
+                </div>
+                <div class="card">
+                    <h4>Social</h4>
+                    <p>Valorização da comunidade local, saúde do trabalhador e fomento ao comércio justo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="praticas" class="secao">
+            <h3>Práticas Sustentáveis no Campo</h3>
+            <p>Métodos práticos essenciais que transformam o manejo agrícola moderno:</p>
+            <div class="grid">
+                <div class="card">
+                    <h5>Rotação de Culturas</h5>
+                    <p>Alternar espécies vegetais na mesma área evita a exaustão de nutrientes no solo.</p>
+                </div>
+                <div class="card">
+                    <h5>Plantio Direto</h5>
+                    <p>Cultivo sobre os resíduos da colheita anterior, protegendo a terra contra erosões.</p>
+                </div>
+                <div class="card">
+                    <h5>Uso de Bioinsumos</h5>
+                    <p>Substituição de defensivos pesados por polinizadores e predadores naturais de pragas.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Portal AgroSustentável. Desenvolvido via GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
